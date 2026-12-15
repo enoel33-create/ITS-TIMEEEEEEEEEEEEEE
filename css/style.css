@@ -1,0 +1,62 @@
+/******************************
+       Universal Styles
+*******************************/
+*{
+margin: 0;
+padding: 0;
+font-family:  "Mountains of Christmas", serif;;
+
+}
+
+
+
+/******************************
+       Header Styles
+*******************************/
+
+#header{
+   height: 100vh;
+    background-image: url(../images/backround.jpeg);
+    background-position: center;
+    background-size: cover;
+}
+
+
+.header-text{
+       text-align: center;
+}
+
+h1{
+       padding: 70px;
+       font-size: 100px;
+       color: #cf0f0f;
+}
+
+
+.container{
+       text-align: center;
+       margin-top: 30px;
+}
+
+.letter-text{
+       display: inline-block;
+       font-size: 30px;
+       width: 600px;
+       text-align: left;
+       color: rgb(49, 48, 48);
+}
+
+
+
+h2{
+       color: #cf0f0f; 
+}
+
+
+
+.list-text{
+       display: inline-block;
+       text-align: left;
+       margin-left: 100px;
+       font-size: 30px;
+}
